@@ -1,0 +1,15 @@
+# Cloudflare Pages settings. Keeps private and offer pages out of search engines.
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex, nofollow
+https://:version.:project.pages.dev/*
+  X-Robots-Tag: noindex, nofollow
+/winston/*
+  X-Robots-Tag: noindex, nofollow
+/jimspizza/*
+  X-Robots-Tag: noindex, nofollow
+/lindah/*
+  X-Robots-Tag: noindex, nofollow
+/yearly/*
+  X-Robots-Tag: noindex, nofollow
+/mockup/*
+  X-Robots-Tag: noindex
