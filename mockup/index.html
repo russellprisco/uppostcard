@@ -86,7 +86,7 @@ section.s{padding-block:52px 8px}
 <header class="topbar band">
   <div class="wrap">
     <a class="brand" href="../" style="background:none;color:inherit;padding:0;font-size:22px">UP Postcard</a>
-    <a href="sms:+19062990083">Text us: (906) 299-0083</a>
+    <a href="sms:+12313334952">Text us: (231) 333-4952</a>
   </div>
 </header>
 
@@ -128,7 +128,7 @@ section.s{padding-block:52px 8px}
       <div class="thanks" id="thanks" hidden>
         <h2>Got it. Thank you!</h2>
         <p>We will text you soon to confirm your category and get your free mockup started.</p>
-        <p>Want to talk right now? Call or text <a href="tel:+19062990083"><strong>(906) 299-0083</strong></a>.</p>
+        <p>Want to talk right now? Call or text <a href="tel:+12313334952"><strong>(231) 333-4952</strong></a>.</p>
       </div>
     </div>
   </div>
@@ -196,11 +196,11 @@ section.s{padding-block:52px 8px}
     <h2>Ready to see your ad on the card?</h2>
     <p>Spots are open through Thursday, November 12, or until they sell out.</p>
     <a class="btn" href="#form" id="up">Request My Free Mockup</a>
-    <p class="numline">Or call or text <a href="tel:+19062990083"><strong>(906) 299-0083</strong></a></p>
+    <p class="numline">Or call or text <a href="tel:+12313334952"><strong>(231) 333-4952</strong></a></p>
   </div>
 </section>
 
-<footer class="band"><div class="wrap sutwrap"><a class="sutlogo" href="../" aria-label="UP Postcard, presented by Support the UP"><span class="u"><span class="up">UP</span><span class="pc">Postcard</span></span><span class="bar"></span><span class="by"><small>Presented by</small><b>Support the <i>UP</i></b></span></a><p>Holiday 2026 &middot; Call or text (906) 299-0083</p></div></footer>
+<footer class="band"><div class="wrap sutwrap"><a class="sutlogo" href="../" aria-label="UP Postcard, presented by Support the UP"><span class="u"><span class="up">UP</span><span class="pc">Postcard</span></span><span class="bar"></span><span class="by"><small>Presented by</small><b>Support the <i>UP</i></b></span></a><p>Holiday 2026 &middot; Call or text (231) 333-4952</p></div></footer>
 
 <div class="lb" id="lb" role="dialog" aria-label="Expanded image"><button type="button" id="lbx">Close</button><img alt="" id="lbi"></div>
 
@@ -210,7 +210,7 @@ section.s{padding-block:52px 8px}
    PIXEL_ID: your Meta (Facebook) pixel ID, digits only. Empty = no tracking. */
 var WEB3FORMS_KEY = "52a14bac-d649-4b10-861f-273b0870c640";
 var PIXEL_ID = "2365810330822956";
-var SMS_NUMBER = "+19062990083";
+var SMS_NUMBER = "+12313334952";
 
 (function () {
   if (PIXEL_ID) {
@@ -258,7 +258,7 @@ var SMS_NUMBER = "+19062990083";
     fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(payload) })
       .then(function (r) { return r.json(); })
       .then(function (j) { if (j && j.success) thanks(); else throw new Error('fail'); })
-      .catch(function () { go.disabled = false; go.textContent = 'Request My Free Mockup'; showErr('Sorry, that did not go through. Please call or text (906) 299-0083 and we will take care of it.'); });
+      .catch(function () { go.disabled = false; go.textContent = 'Request My Free Mockup'; showErr('Sorry, that did not go through. Please call or text (231) 333-4952 and we will take care of it.'); });
   });
 
   var lb = document.getElementById('lb'), lbi = document.getElementById('lbi'), lbx = document.getElementById('lbx');
